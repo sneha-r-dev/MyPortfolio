@@ -1,0 +1,667 @@
+
+/* ==================================================
+   VIDEO EDITING PAGE - GLOBAL
+================================================== */
+
+:host {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: clip;
+  box-sizing: border-box;
+}
+
+.video-editing-page,
+.video-editing-page * {
+  box-sizing: border-box;
+}
+
+.video-editing-page {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  background: #ffffff;
+  color: #392725;
+  overflow: hidden;
+}
+
+/* ==================================================
+   COMMON LABEL
+================================================== */
+
+.section-label {
+  display: inline-block;
+  color: #d98291;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+/* ==================================================
+   INTRODUCTION
+================================================== */
+
+.editing-intro {
+  width: 100%;
+  padding: 45px 8% 25px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.editing-intro-content {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.editing-intro h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 5vw, 65px);
+  font-weight: 400;
+  line-height: 1.15;
+  color: #392725;
+  margin: 0 0 25px;
+}
+
+.editing-intro h1 span {
+  color: #d98291;
+  font-style: italic;
+}
+
+.editing-intro p {
+  max-width: 760px;
+  margin: 0 auto 15px;
+  color: #76615b;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.editing-intro p b {
+  color: #d98291;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* ==================================================
+   SELECTED PROJECTS
+================================================== */
+
+.editing-work {
+  width: 100%;
+  min-width: 0;
+  padding: 35px 8% 50px;
+  background: #ffffff;
+}
+
+.editing-project {
+  display: grid;
+  width: 100%;
+  max-width: 1250px;
+  min-width: 0;
+  margin: 0 auto 100px;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  align-items: center;
+  gap: clamp(30px, 5vw, 75px);
+}
+
+.editing-project:last-child {
+  margin-bottom: 0;
+}
+
+.editing-project.reverse {
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+}
+
+.editing-project.reverse .project-video {
+  order: 2;
+}
+
+.editing-project.reverse .project-info {
+  order: 1;
+}
+
+/* ==================================================
+   PROJECT VIDEO THUMBNAILS
+================================================== */
+
+.project-video {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #171313;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.project-video img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.project-video:hover img {
+  transform: scale(1.04);
+}
+
+.video-play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 62px;
+  height: 44px;
+  color: #ffffff;
+  background: rgba(210, 30, 40, 0.95);
+  border-radius: 12px;
+  font-size: 27px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.project-video:hover .video-play-button {
+  background: #b91520;
+  transform: translate(-50%, -50%) scale(1.08);
+}
+
+/* ==================================================
+   PROJECT INFORMATION
+================================================== */
+
+.project-info {
+  width: 100%;
+  min-width: 0;
+}
+
+.project-number {
+  display: inline-block;
+  color: #d98291;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.project-info h3 {
+  font-family: Georgia, serif;
+  font-size: clamp(27px, 3vw, 38px);
+  font-weight: 400;
+  color: #392725;
+  line-height: 1.2;
+  margin: 0 0 22px;
+}
+
+.project-info p {
+  color: #76615b;
+  font-size: 14px;
+  line-height: 1.95;
+  white-space: pre-line;
+  margin: 0;
+}
+
+/* ==================================================
+   REELS SECTION
+================================================== */
+
+.editing-reels {
+  width: 100%;
+  min-width: 0;
+  padding: 55px 0 50px;
+  background: #fff9fa;
+  overflow: hidden;
+}
+
+.reels-heading {
+  width: 100%;
+  max-width: 780px;
+  margin: 0 auto 45px;
+  padding: 0 25px;
+  text-align: center;
+}
+
+.reels-heading h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(34px, 4vw, 48px);
+  font-weight: 400;
+  color: #392725;
+  margin: 0 0 18px;
+}
+
+.reels-heading h2 span {
+  color: #d98291;
+  font-style: italic;
+}
+
+.reels-heading p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #76615b;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* ==================================================
+   REELS CAROUSEL
+================================================== */
+
+.reels-carousel {
+  position: relative;
+  width: 88%;
+  max-width: 1100px;
+  min-width: 0;
+  margin: 0 auto;
+  padding: 10px 0 25px;
+  overflow: hidden;
+}
+
+.reels-track {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: stretch;
+
+  width: max-content;
+  max-width: none;
+  gap: 0;
+
+  animation: reelsScroll 40s linear infinite;
+  -webkit-animation: reelsScroll 40s linear infinite;
+
+  will-change: transform;
+}
+
+/* Pause when hovered on desktop */
+
+@media (hover: hover) and (pointer: fine) {
+  .reels-carousel:hover .reels-track {
+    animation-play-state: paused;
+    -webkit-animation-play-state: paused;
+  }
+}
+
+/* ==================================================
+   REEL CARDS
+================================================== */
+
+.reel-card {
+  display: block;
+
+  flex: 0 0 240px;
+  width: 240px;
+  min-width: 240px;
+  max-width: 240px;
+
+  margin: 0 25px 0 0;
+  padding: 10px;
+
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(57, 39, 37, 0.07);
+
+  overflow: hidden;
+  text-decoration: none;
+}
+
+/* ==================================================
+   REEL THUMBNAILS
+================================================== */
+
+.reel-video {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #171313;
+}
+
+.reel-video img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.reel-card:hover .reel-video img {
+  transform: scale(1.04);
+}
+
+.reel-play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 48px;
+  height: 35px;
+
+  color: #ffffff;
+  background: rgba(210, 30, 40, 0.95);
+  border-radius: 10px;
+  font-size: 23px;
+
+  transition: transform 0.3s ease;
+}
+
+.reel-card:hover .reel-play-button {
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+/* ==================================================
+   INFINITE CAROUSEL ANIMATION
+   Requires 10 original + 10 duplicate cards
+================================================== */
+
+@keyframes reelsScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@-webkit-keyframes reelsScroll {
+  from {
+    -webkit-transform: translateX(0);
+  }
+
+  to {
+    -webkit-transform: translateX(-50%);
+  }
+}
+
+/* ==================================================
+   CLOSING SECTION
+================================================== */
+
+.editing-outro {
+  width: 100%;
+  padding: 65px 8%;
+  background: #ffffff;
+  text-align: center;
+}
+
+.outro-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.editing-outro h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 400;
+  line-height: 1.35;
+  color: #392725;
+  margin: 0 0 22px;
+}
+
+.editing-outro h2 span {
+  display: block;
+  color: #d98291;
+  font-style: italic;
+}
+
+.editing-outro p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #76615b;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* ==================================================
+   TABLET / IPAD
+================================================== */
+
+@media (min-width: 651px) and (max-width: 1024px) {
+
+  .editing-intro {
+    padding: 43px 6% 30px;
+  }
+
+  .editing-work {
+    padding: 35px 6% 43px;
+  }
+
+  .editing-project,
+  .editing-project.reverse {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 25px;
+    margin-bottom: 65px;
+  }
+
+  .editing-project .project-video,
+  .editing-project.reverse .project-video {
+    order: 1;
+    width: 100%;
+  }
+
+  .editing-project .project-info,
+  .editing-project.reverse .project-info {
+    order: 2;
+    width: 100%;
+  }
+
+  .project-info h3 {
+    font-size: 30px;
+  }
+
+  .project-info p {
+    font-size: 14px;
+    line-height: 1.85;
+  }
+
+  .reels-carousel {
+    width: 92%;
+    max-width: 100%;
+  }
+
+  .reel-card {
+    flex-basis: 220px;
+    width: 220px;
+    min-width: 220px;
+    max-width: 220px;
+    margin-right: 20px;
+  }
+
+  .editing-outro {
+    padding: 60px 6%;
+  }
+}
+
+/* ==================================================
+   MOBILE
+================================================== */
+
+@media (max-width: 650px) {
+
+  .editing-intro {
+    padding: 45px 6% 30px;
+  }
+
+  .editing-intro h1 {
+    font-size: clamp(34px, 9vw, 42px);
+  }
+
+  .editing-intro p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .editing-work {
+    padding: 25px 5% 40px;
+  }
+
+  .editing-project,
+  .editing-project.reverse {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 20px;
+    margin-bottom: 55px;
+  }
+
+  .editing-project .project-video,
+  .editing-project.reverse .project-video {
+    order: 1;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+  }
+
+  .editing-project .project-info,
+  .editing-project.reverse .project-info {
+    order: 2;
+    width: 100%;
+    padding: 0 3px;
+  }
+
+  .project-info h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+  }
+
+  .project-info p {
+    font-size: 13px;
+    line-height: 1.85;
+  }
+
+  .project-number {
+    font-size: 9px;
+    margin-bottom: 12px;
+  }
+
+  .video-play-button {
+    width: 54px;
+    height: 39px;
+    font-size: 24px;
+  }
+
+  /* Reels heading */
+
+  .editing-reels {
+    padding: 43px 0 45px;
+  }
+
+  .reels-heading {
+    padding: 0 7%;
+    margin-bottom: 30px;
+  }
+
+  .reels-heading h2 {
+    font-size: 34px;
+  }
+
+  .reels-heading p {
+    font-size: 13px;
+  }
+
+  /* Mobile carousel */
+
+  .reels-carousel {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px 0 25px;
+    overflow: hidden;
+  }
+
+  .reels-track {
+    animation-duration: 35s;
+    -webkit-animation-duration: 35s;
+  }
+
+  .reel-card {
+    flex: 0 0 78vw;
+    width: 78vw;
+    min-width: 78vw;
+    max-width: 78vw;
+
+    margin-right: 15px;
+    padding: 8px;
+    border-radius: 10px;
+  }
+
+  .reel-video {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+  }
+
+  .reel-play-button {
+    width: 44px;
+    height: 33px;
+    font-size: 21px;
+  }
+
+  /* Closing */
+
+  .editing-outro {
+    padding: 43px 7%;
+  }
+
+  .editing-outro h2 {
+    font-size: 32px;
+  }
+
+  .editing-outro p {
+    font-size: 13px;
+  }
+}
+
+/* ==================================================
+   SMALL MOBILE
+================================================== */
+
+@media (max-width: 380px) {
+
+  .editing-intro h1 {
+    font-size: 33px;
+  }
+
+  .editing-work {
+    padding-left: 4%;
+    padding-right: 4%;
+  }
+
+  .project-info h3 {
+    font-size: 25px;
+  }
+
+  .reel-card {
+    flex-basis: 82vw;
+    width: 82vw;
+    min-width: 82vw;
+    max-width: 82vw;
+    margin-right: 12px;
+  }
+}
+
+/* ==================================================
+   REDUCED MOTION
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .project-video img,
+  .reel-video img,
+  .video-play-button,
+  .reel-play-button {
+    transition: none;
+  }
+}

@@ -1,0 +1,899 @@
+
+/* ==================================================
+   PHOTOGRAPHY PAGE - GLOBAL
+================================================== */
+
+:host {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.photography-page,
+.photography-page * {
+  box-sizing: border-box;
+}
+
+.photography-page {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  background: #ffffff;
+  color: #392725;
+  font-family: inherit;
+}
+
+.photography-page img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photography-page a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.section-label {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  color: #a4777d;
+  text-transform: uppercase;
+}
+
+
+/* ==================================================
+   HERO SECTION
+================================================== */
+
+.photo-hero {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 7%;
+  width: 100%;
+  padding: 90px 9% 53px;
+  background: #fff9fa;
+}
+
+.photo-hero-content {
+  max-width: 560px;
+}
+
+.photo-hero h1 {
+  margin: 25px 0;
+  font-size: clamp(48px, 6vw, 82px);
+  line-height: 1.06;
+  font-weight: 500;
+  letter-spacing: -3px;
+}
+
+.photo-hero h1 span,
+.photo-intro h2 span,
+.section-heading h2 span,
+.gallery-heading h2 span,
+.festival-heading h2 span,
+.trek-heading h2 span,
+.photo-philosophy h2 span,
+.photo-closing h2 span {
+  color: #d98291;
+}
+
+.hero-description {
+  max-width: 440px;
+  margin: 0;
+  color: #766765;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.primary-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 21px;
+  background: #392725;
+  color: #ffffff !important;
+  font-size: 12px;
+  transition: background 0.3s ease;
+}
+
+.primary-link:hover {
+  background: #d98291;
+}
+
+.primary-link span {
+  font-size: 17px;
+}
+
+.secondary-link {
+  font-size: 12px;
+  color: #766765;
+  border-bottom: 1px solid #d98291;
+  padding-bottom: 5px;
+}
+
+.hero-caption {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 75px;
+  color: #a18c89;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.caption-line {
+  width: 35px;
+  height: 1px;
+  background: #d98291;
+}
+
+.photo-hero-image {
+  position: relative;
+  width: 100%;
+  height: 510px;
+  overflow: hidden;
+}
+
+.photo-hero-image img {
+  transition: transform 0.7s ease;
+}
+
+.photo-hero-image:hover img {
+  transform: scale(1.04);
+}
+
+.hero-image-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  width: 100%;
+  padding: 30px;
+  color: #ffffff;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.55));
+}
+
+.hero-image-caption span:first-child {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.hero-image-caption span:last-child {
+  font-size: 17px;
+}
+
+
+/* ==================================================
+   INTRODUCTION
+================================================== */
+
+.photo-intro {
+  display: grid;
+  grid-template-columns: 0.35fr 1fr;
+  gap: 8%;
+  padding: 110px 12%;
+  background: #ffffff;
+}
+
+.intro-number {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #a18c89;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.intro-line {
+  width: 35px;
+  height: 1px;
+  background: #d98291;
+}
+
+.intro-content {
+  max-width: 700px;
+}
+
+.intro-content h2 {
+  margin: 0 0 25px;
+  font-size: clamp(32px, 4vw, 52px);
+  line-height: 1.25;
+  font-weight: 500;
+  letter-spacing: -1.5px;
+}
+
+.intro-content p {
+  max-width: 570px;
+  margin: 0;
+  color: #766765;
+  font-size: 14px;
+  line-height: 2;
+}
+
+
+/* ==================================================
+   FEATURED STORIES
+================================================== */
+
+.photo-stories {
+  padding: 90px 9%;
+  background: #fff9fa;
+}
+
+.section-heading,
+.gallery-heading,
+.festival-heading,
+.trek-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 45px;
+}
+
+.section-heading h2,
+.gallery-heading h2,
+.festival-heading h2,
+.trek-heading h2 {
+  margin: 15px 0 0;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 500;
+  letter-spacing: -1.5px;
+}
+
+.section-heading > p,
+.gallery-heading > p,
+.festival-heading > p,
+.trek-heading > p {
+  max-width: 300px;
+  margin: 0;
+  color: #766765;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.featured-stories {
+  display: grid;
+  grid-template-columns: 1.3fr 0.8fr;
+  gap: 25px;
+}
+
+.story-card {
+  min-width: 0;
+}
+
+.story-image {
+  position: relative;
+  height: 480px;
+  overflow: hidden;
+  background: #eee5e5;
+}
+
+.story-small .story-image {
+  height: 480px;
+}
+
+.story-image img {
+  transition: transform 0.7s ease;
+}
+
+.story-card:hover .story-image img {
+  transform: scale(1.05);
+}
+
+.story-index {
+  position: absolute;
+  top: 22px;
+  left: 22px;
+  color: #ffffff;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.story-overlay {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 70px 30px 30px;
+  color: #ffffff;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
+}
+
+.story-category {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.story-overlay h3 {
+  margin: 12px 0;
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.story-overlay p {
+  max-width: 380px;
+  margin: 0 0 20px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.story-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 11px;
+  border-bottom: 1px solid #d98291;
+  padding-bottom: 6px;
+}
+
+.story-link span {
+  color: #f0a6b2;
+}
+
+
+/* ==================================================
+   GENERAL PHOTO GALLERY
+================================================== */
+
+.photo-gallery-section {
+  padding: 40px 9%;
+  background: #ffffff;
+}
+
+.photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.gallery-item,
+.festival-card,
+.trek-card {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 4 / 5;
+  margin: 0;
+  overflow: hidden;
+  background: #f5eeee;
+}
+
+.gallery-item img,
+.festival-card img,
+.trek-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.gallery-item:hover img,
+.festival-card:hover img,
+.trek-card:hover img {
+  transform: scale(1.05);
+}
+
+.gallery-item figcaption,
+.festival-card figcaption,
+.trek-card figcaption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 25px 18px 16px;
+  color: #ffffff;
+  font-size: 11px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.65));
+}
+
+.gallery-item figcaption span:first-child,
+.festival-card figcaption span:first-child,
+.trek-card figcaption span:first-child {
+  font-size: 9px;
+  letter-spacing: 1px;
+  opacity: 0.8;
+}
+
+
+/* ==================================================
+   FESTIVAL PHOTOGRAPHY
+================================================== */
+
+.festival-section {
+  padding: 40px 9%;
+  background: #fff9fa;
+}
+
+.festival-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+
+/* ==================================================
+   TREKKING PHOTOGRAPHY
+================================================== */
+
+.trek-section {
+  padding: 100px 9%;
+  background: #ffffff;
+}
+
+.trek-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+
+/* ==================================================
+   PHOTOGRAPHY PHILOSOPHY
+================================================== */
+
+.photo-philosophy {
+  padding: 50px 15%;
+  text-align: center;
+  background: #fff9fa;
+}
+
+.photo-philosophy h2 {
+  max-width: 850px;
+  margin: 30px auto;
+  font-size: clamp(34px, 5vw, 58px);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -1.5px;
+}
+
+.photo-philosophy p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: #766765;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.philosophy-signature {
+  margin-top: 40px;
+  color: #a4777d;
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+
+/* ==================================================
+   CLOSING SECTION
+================================================== */
+
+.photo-closing {
+  padding: 110px 10%;
+  text-align: center;
+  background: #392725;
+  color: #ffffff;
+}
+
+.photo-closing .section-label {
+  color: #e3a0aa;
+}
+
+.photo-closing h2 {
+  margin: 30px 0 20px;
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 1.12;
+  font-weight: 500;
+  letter-spacing: -2px;
+}
+
+.photo-closing h2 span {
+  color: #e3a0aa;
+}
+
+.photo-closing p {
+  max-width: 500px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+
+/* ==================================================
+   TABLET / IPAD
+================================================== */
+
+@media (max-width: 1024px) {
+
+  .photo-hero {
+    grid-template-columns: 1fr 0.85fr;
+    gap: 5%;
+    padding: 75px 6%;
+  }
+
+  .photo-hero-image {
+    height: 420px;
+  }
+
+  .photo-intro {
+    padding: 85px 8%;
+    gap: 5%;
+  }
+
+  .photo-stories,
+  .photo-gallery-section,
+  .festival-section,
+  .trek-section {
+    padding: 43px 6%;
+  }
+
+  .story-image,
+  .story-small .story-image {
+    height: 410px;
+  }
+
+  .photo-gallery,
+  .festival-gallery,
+  .trek-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .photo-philosophy {
+    padding: 95px 10%;
+  }
+
+}
+
+
+/* ==================================================
+   MOBILE
+================================================== */
+
+@media (max-width: 600px) {
+
+  .photo-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+    padding: 43px 6% 55px;
+  }
+
+  .photo-hero-content {
+    width: 100%;
+  }
+
+  .photo-hero h1 {
+    margin: 20px 0;
+    font-size: clamp(45px, 12vw, 60px);
+    letter-spacing: -2px;
+  }
+
+  .hero-description {
+    font-size: 13px;
+  }
+
+  .hero-actions {
+    gap: 18px;
+    margin-top: 25px;
+  }
+
+  .hero-caption {
+    margin-top: 35px;
+  }
+
+  .photo-hero-image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+  }
+
+  .hero-image-caption {
+    padding: 22px;
+  }
+
+
+  /* INTRO */
+
+  .photo-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 43px 7%;
+  }
+
+  .intro-content h2 {
+    font-size: 35px;
+  }
+
+  .intro-content p {
+    font-size: 13px;
+  }
+
+
+  /* SECTION HEADINGS */
+
+  .photo-stories,
+  .photo-gallery-section,
+  .festival-section,
+  .trek-section {
+    padding: 43px 6%;
+  }
+
+  .section-heading,
+  .gallery-heading,
+  .festival-heading,
+  .trek-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+
+  .section-heading h2,
+  .gallery-heading h2,
+  .festival-heading h2,
+  .trek-heading h2 {
+    font-size: 34px;
+  }
+
+  .section-heading > p,
+  .gallery-heading > p,
+  .festival-heading > p,
+  .trek-heading > p {
+    max-width: 100%;
+    font-size: 12px;
+  }
+
+
+  /* FEATURED STORIES */
+
+  .featured-stories {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .story-image,
+  .story-small .story-image {
+    height: auto;
+    aspect-ratio: 4 / 5;
+  }
+
+  .story-overlay {
+    padding: 65px 20px 22px;
+  }
+
+  .story-overlay h3 {
+    font-size: 25px;
+  }
+
+  .story-overlay p {
+    font-size: 11px;
+  }
+
+
+  /* GALLERIES */
+
+  .photo-gallery,
+  .festival-gallery,
+  .trek-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .gallery-item,
+  .festival-card,
+  .trek-card {
+    aspect-ratio: 4 / 5;
+  }
+
+  .gallery-item figcaption,
+  .festival-card figcaption,
+  .trek-card figcaption {
+    padding: 20px 10px 12px;
+    font-size: 9px;
+  }
+
+
+  /* PHILOSOPHY */
+
+  .photo-philosophy {
+    padding: 75px 7%;
+  }
+
+  .photo-philosophy h2 {
+    font-size: 36px;
+  }
+
+  .photo-philosophy p {
+    font-size: 12px;
+  }
+
+
+  /* CLOSING */
+
+  .photo-closing {
+    padding: 80px 7%;
+  }
+
+  .photo-closing h2 {
+    font-size: 46px;
+    letter-spacing: -1px;
+  }
+
+  .photo-closing p {
+    font-size: 12px;
+  }
+
+}
+
+
+/* ==================================================
+   SMALL MOBILE
+================================================== */
+
+@media (max-width: 360px) {
+
+  .photo-gallery,
+  .festival-gallery,
+  .trek-gallery {
+    gap: 9px;
+  }
+
+  .gallery-item figcaption,
+  .festival-card figcaption,
+  .trek-card figcaption {
+    font-size: 8px;
+  }
+
+  .photo-hero h1 {
+    font-size: 43px;
+  }
+
+  .photo-closing h2 {
+    font-size: 39px;
+  }
+
+}
+
+
+/* ==================================================
+   THE STORY BEHIND THE LENS
+================================================== */
+
+.behind-lens {
+  width: 100%;
+  padding: 43px 10%;
+  background: #ffffff;
+}
+
+.behind-lens-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #f0e3e5;
+}
+
+.behind-lens-number {
+  color: #a18c89;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.behind-lens-content {
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  gap: 10%;
+  padding-top: 65px;
+  align-items: start;
+}
+
+.behind-lens-title h2 {
+  max-width: 550px;
+  margin: 0;
+  font-size: clamp(38px, 5vw, 62px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -2px;
+}
+
+.behind-lens-title h2 span {
+  color: #d98291;
+}
+
+.behind-lens-story {
+  padding-top: 8px;
+}
+
+.behind-lens-story p {
+  margin: 0 0 22px;
+  color: #766765;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.behind-lens-signature {
+  display: inline-block;
+  margin-top: 15px;
+  color: #a4777d;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  line-height: 1.8;
+}
+
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+
+  .behind-lens {
+    padding: 43px 7%;
+  }
+
+  .behind-lens-content {
+    gap: 7%;
+  }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .behind-lens {
+    padding: 43px 7%;
+  }
+
+  .behind-lens-label {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .behind-lens-content {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding-top: 40px;
+  }
+
+  .behind-lens-title h2 {
+    font-size: 39px;
+    letter-spacing: -1.5px;
+  }
+
+  .behind-lens-story p {
+    font-size: 13px;
+  }
+
+}
+
+

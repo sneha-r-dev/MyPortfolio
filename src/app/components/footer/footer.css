@@ -1,0 +1,155 @@
+
+:host {
+  display: block;
+  width: 100%;
+  margin-top: auto;
+}
+
+/* Main Footer */
+.portfolio-footer {
+  width: 100%;
+  padding: 40px 8% 0;
+  background: #ffffff;
+  color: #392725;
+  border-top: 1px solid #f0e3e5;
+}
+
+/* Footer Top */
+.footer-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding-bottom: 32px;
+  gap: 40px;
+}
+
+/* Footer Brand */
+.footer-brand {
+  flex: 1;
+}
+
+.brand-name {
+  color: #392725;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 25px;
+  letter-spacing: 3px;
+  text-decoration: none;
+}
+
+.brand-name span {
+  color: #D98291;
+}
+
+/* Footer Tagline */
+.footer-tagline {
+  margin-top: 18px;
+  color: #76615b;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* Social Links Section */
+.footer-socials {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  min-width: 180px;
+}
+
+/* Social Section Heading */
+.footer-socials .section-label {
+  display: block;
+  color: #D98291;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+/* Social Link */
+.footer-socials a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #66514c;
+  font-size: 14px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-socials a i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  font-size: 19px;
+}
+
+.footer-socials a span {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.footer-socials a:hover {
+  color: #D98291;
+  transform: translateX(4px);
+}
+
+/* Copyright Section */
+.footer-bottom {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  padding: 18px 8%;
+  background: #ffffff;
+  border-top: 1px solid #e7d0c8;
+  text-align: center;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: grey;
+  font-size: 16px;
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+
+  .portfolio-footer {
+    padding: 32px 6% 0;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+    padding-bottom: 28px;
+  }
+
+  .brand-name {
+    font-size: 23px;
+  }
+
+  .footer-tagline {
+    font-size: 13px;
+  }
+
+  .footer-socials {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .footer-socials .section-label {
+    margin-bottom: 4px;
+  }
+
+  .footer-bottom {
+    padding: 18px 6%;
+  }
+
+  .footer-bottom p {
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,367 @@
+
+/* ==========================================
+   MUSIC PAGE
+========================================== */
+
+:host {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.music-videos,
+.music-videos * {
+  box-sizing: border-box;
+}
+
+.music-videos {
+  width: 100%;
+  padding: 43px 7%;
+  background: #fbf8f6;
+  overflow: hidden;
+  color: #392725;
+}
+
+/* ==========================================
+   SECTION HEADING
+========================================== */
+
+.music-videos-heading {
+  max-width: 750px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.section-label {
+  display: block;
+  margin-bottom: 18px;
+  color: #c77f8b;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.music-videos-heading h2 {
+  margin: 0;
+  color: #392725;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.music-videos-heading h2 span {
+  color: #c77f8b;
+  font-style: italic;
+}
+
+.music-videos-heading p {
+  margin: 20px 0 0;
+  color: #81716e;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   HORIZONTAL VIDEO ROW
+========================================== */
+
+.music-video-grid {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 28px;
+
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  padding: 10px 4px 25px;
+
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+
+  scrollbar-width: thin;
+  scrollbar-color: #c77f8b #eadfdb;
+}
+
+/* SCROLLBAR */
+
+.music-video-grid::-webkit-scrollbar {
+  height: 6px;
+}
+
+.music-video-grid::-webkit-scrollbar-track {
+  background: #eadfdb;
+  border-radius: 10px;
+}
+
+.music-video-grid::-webkit-scrollbar-thumb {
+  background: #c77f8b;
+  border-radius: 10px;
+}
+
+/* ==========================================
+   VIDEO CARD
+========================================== */
+
+.music-video-card {
+  display: block;
+  flex: 0 0 calc((100% - 56px) / 3);
+  min-width: 0;
+
+  background: #ffffff;
+  border: 1px solid rgba(57, 39, 37, 0.07);
+
+  padding-bottom: 22px;
+
+  color: inherit;
+  text-decoration: none;
+
+  box-shadow: 0 12px 35px rgba(57, 39, 37, 0.06);
+
+  scroll-snap-align: start;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.music-video-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 40px rgba(57, 39, 37, 0.11);
+}
+
+/* ==========================================
+   VIDEO THUMBNAIL
+========================================== */
+
+.video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #211b1a;
+}
+
+.video-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  transition: transform 0.5s ease;
+}
+
+.music-video-card:hover .video-frame img {
+  transform: scale(1.05);
+}
+
+/* ==========================================
+   YOUTUBE PLAY BUTTON
+========================================== */
+
+.play-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 58px;
+  height: 40px;
+
+  background: #ff0000;
+  border-radius: 12px;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+
+  transition: transform 0.3s ease;
+}
+
+.play-triangle {
+  width: 0;
+  height: 0;
+
+  border-top: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  border-left: 13px solid #ffffff;
+
+  margin-left: 3px;
+}
+
+.music-video-card:hover .play-icon {
+  transform: translate(-50%, -50%) scale(1.12);
+}
+
+/* ==========================================
+   VIDEO TEXT
+========================================== */
+
+.music-video-card h3 {
+  margin: 22px 20px 8px;
+
+  color: #392725;
+
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.music-video-card p {
+  margin: 0 20px;
+
+  color: #897975;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1024px) {
+
+  .music-videos {
+    padding: 75px 5%;
+  }
+
+  .music-video-grid {
+    gap: 22px;
+  }
+
+  .music-video-card {
+    flex: 0 0 42%;
+  }
+
+  .music-video-card h3 {
+    font-size: 19px;
+    margin: 18px 16px 8px;
+  }
+
+  .music-video-card p {
+    margin: 0 16px;
+    font-size: 12px;
+  }
+}
+
+/* ==========================================
+   IPAD PORTRAIT
+========================================== */
+
+@media (max-width: 768px) {
+
+  .music-videos {
+    padding: 43px 5%;
+  }
+
+  .music-videos-heading {
+    margin-bottom: 40px;
+  }
+
+  .music-videos-heading h2 {
+    font-size: 43px;
+  }
+
+  .music-video-grid {
+    gap: 20px;
+  }
+
+  .music-video-card {
+    flex: 0 0 65%;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+
+  .music-videos {
+    padding: 60px 6%;
+  }
+
+  .music-videos-heading {
+    margin-bottom: 35px;
+  }
+
+  .music-videos-heading h2 {
+    font-size: 36px;
+  }
+
+  .music-videos-heading p {
+    font-size: 13px;
+  }
+
+  .music-video-grid {
+    gap: 18px;
+    padding: 8px 2px 22px;
+  }
+
+  .music-video-card {
+    flex: 0 0 85%;
+  }
+
+  .music-video-card h3 {
+    margin: 17px 16px 7px;
+    font-size: 20px;
+  }
+
+  .music-video-card p {
+    margin: 0 16px;
+    font-size: 12px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+
+  .music-videos {
+    padding: 55px 5%;
+  }
+
+  .music-videos-heading h2 {
+    font-size: 32px;
+  }
+
+  .music-video-card {
+    flex: 0 0 90%;
+  }
+
+  .music-video-card h3 {
+    font-size: 18px;
+  }
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .music-video-grid {
+    scroll-behavior: auto;
+  }
+
+  .music-video-card,
+  .video-frame img,
+  .play-icon {
+    transition: none;
+  }
+}

@@ -1,0 +1,67 @@
+/* You can add global styles to this file, and also import other style files */
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+/* * {
+  font-family: 'Poppins', sans-serif;
+} */
+
+
+body {
+  min-height: 100vh;
+}
+
+app-root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+app-navbar,
+app-footer {
+  display: block;
+  flex-shrink: 0;
+}
+
+.page-content {
+  flex: 1 0 auto;
+  min-height: 0;
+}
+@media (max-width: 1024px) {
+
+  app-root iframe {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    border: 0 !important;
+  }
+
+  app-root .project-video,
+  app-root .reel-video {
+    position: relative !important;
+    width: 100% !important;
+    overflow: hidden !important;
+  }
+
+  app-root .project-video {
+    aspect-ratio: 16 / 9 !important;
+  }
+
+  app-root .reel-video {
+    aspect-ratio: 9 / 16 !important;
+  }
+}
+
+.playlist-placeholder iframe {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  min-width: 100% !important;
+  min-height: 100% !important;
+  display: block !important;
+}

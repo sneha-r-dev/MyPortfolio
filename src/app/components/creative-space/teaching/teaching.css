@@ -1,0 +1,841 @@
+
+/* ========================================
+   TEACHING COMPONENT - GLOBAL
+======================================== */
+
+:host {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: clip;
+  box-sizing: border-box;
+}
+
+.teaching-page,
+.teaching-page * {
+  box-sizing: border-box;
+}
+
+.teaching-page {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  padding: 18px 8% 14px;
+  background: #ffffff;
+  color: #392725;
+  overflow-x: clip;
+}
+
+.teaching-container {
+  width: 100%;
+  max-width: 1250px;
+  min-width: 0;
+  margin: 0 auto;
+}
+
+
+/* ========================================
+   COMMON SECTION LABEL
+======================================== */
+
+.section-label {
+  display: inline-block;
+  color: #D98291;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+
+/* ========================================
+   SECTION 1: CHANNEL STORY
+======================================== */
+
+.channel-story {
+  width: 100%;
+  max-width: 850px;
+  padding: 35px 0 14px;
+}
+
+.channel-story h1 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(42px, 5vw, 60px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0 0 25px;
+  color: #392725;
+}
+
+.channel-story h1 span {
+  color: #D98291;
+}
+
+.story-intro {
+  max-width: 780px;
+  font-size: 19px;
+  line-height: 1.8;
+  color: #392725;
+  margin: 0 0 20px;
+}
+
+.story-description {
+  max-width: 780px;
+  font-size: 15px;
+  line-height: 1.9;
+  color: #76615B;
+  margin: 0 0 30px;
+}
+
+
+/* ========================================
+   CHANNEL LINK
+======================================== */
+
+.channel-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 13px 24px;
+  background: #D98291;
+  color: #ffffff;
+  border: 1px solid #D98291;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.channel-link:hover {
+  background: #392725;
+  border-color: #392725;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+
+/* ========================================
+   DECORATIVE WAVES
+======================================== */
+
+.section-wave {
+  width: 100%;
+  height: 65px;
+  margin: 10px 0 30px;
+  overflow: hidden;
+}
+
+.section-wave svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.section-wave-reverse {
+  margin-top: 20px;
+  margin-bottom: 35px;
+}
+
+
+/* ========================================
+   COMMON SECTION HEADING
+======================================== */
+
+.section-heading {
+  width: 100%;
+  margin-bottom: 38px;
+}
+
+.section-heading h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(32px, 4vw, 44px);
+  font-weight: 500;
+  line-height: 1.2;
+  color: #392725;
+  margin: 0 0 15px;
+}
+
+.section-heading h2 span {
+  color: #D98291;
+}
+
+.section-heading > p {
+  max-width: 680px;
+  color: #76615B;
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+
+/* ========================================
+   SECTION 2: PLAYLISTS
+======================================== */
+
+.playlist-section {
+  width: 100%;
+  min-width: 0;
+  padding: 35px 0 14px;
+  border-top: 1px solid #f0e3e5;
+}
+
+.playlist-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  width: 100%;
+  min-width: 0;
+  margin: 0 auto;
+}
+
+
+/* ========================================
+   PLAYLIST CARD
+======================================== */
+
+.playlist-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  background: #ffffff;
+  border: 1px solid #f0e3e5;
+  border-radius: 12px;
+  overflow: hidden;
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.playlist-card:hover {
+  transform: translateY(-6px);
+  border-color: #D98291;
+  box-shadow: 0 12px 30px rgba(217, 130, 145, 0.10);
+}
+
+
+/* ========================================
+   PLAYLIST THUMBNAIL WRAPPER
+======================================== */
+
+.playlist-placeholder {
+  display: block;
+  position: relative;
+
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+
+  height: auto;
+  aspect-ratio: 16 / 9;
+
+  overflow: hidden;
+
+  background: #fff7f8;
+  border-bottom: 1px solid #f0e3e5;
+
+  margin: 0;
+  padding: 0;
+}
+
+
+/* ========================================
+   THUMBNAIL LINK
+======================================== */
+
+.playlist-preview {
+  position: absolute;
+  inset: 0;
+
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  overflow: hidden;
+  text-decoration: none;
+  background: #fff7f8;
+}
+
+
+/* ========================================
+   THUMBNAIL IMAGE
+======================================== */
+
+.playlist-preview img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  border: none;
+  margin: 0;
+  padding: 0;
+
+  transition: transform 0.4s ease;
+}
+
+.playlist-card:hover .playlist-preview img {
+  transform: scale(1.04);
+}
+
+
+/* ========================================
+   THUMBNAIL OVERLAY
+======================================== */
+
+.thumbnail-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: rgba(57, 39, 37, 0.08);
+
+  transition: background 0.3s ease;
+}
+
+.playlist-card:hover .thumbnail-overlay {
+  background: rgba(57, 39, 37, 0.20);
+}
+
+
+/* ========================================
+   YOUTUBE PLAY BUTTON
+======================================== */
+
+.playlist-play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 55px;
+  height: 38px;
+
+  background: #e62117;
+  color: #ffffff;
+
+  border-radius: 10px;
+  font-size: 28px;
+
+  z-index: 2;
+
+  transition: transform 0.3s ease;
+}
+
+.playlist-preview:hover .playlist-play-button {
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+
+/* ========================================
+   PLAYLIST CONTENT
+======================================== */
+
+.playlist-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+
+  width: 100%;
+  min-width: 0;
+
+  padding: 24px;
+}
+
+.playlist-category {
+  display: inline-block;
+  color: #D98291;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+.playlist-content h3 {
+  color: #392725;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0 0 12px;
+}
+
+.playlist-content p {
+  min-height: 72px;
+  color: #76615B;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0 0 20px;
+}
+
+
+/* ========================================
+   WATCH PLAYLIST LINK
+======================================== */
+
+.playlist-content a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-top: auto;
+
+  color: #D98291;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: color 0.3s ease;
+}
+
+.playlist-content a:hover {
+  color: #392725;
+}
+
+
+/* ========================================
+   SECTION 3: CHANNEL JOURNEY
+======================================== */
+
+.channel-journey {
+  padding: 55px 0 14px;
+  border-top: 1px solid #f0e3e5;
+}
+
+.journey-timeline {
+  max-width: 780px;
+  margin: 45px 0 0 12px;
+  padding-left: 32px;
+  border-left: 1px solid #e7c3ca;
+}
+
+.journey-item {
+  position: relative;
+  padding-bottom: 42px;
+}
+
+.journey-item:last-child {
+  padding-bottom: 0;
+}
+
+.journey-dot {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  left: -39px;
+  top: 4px;
+
+  background: #D98291;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+
+  box-shadow: 0 0 0 1px #D98291;
+}
+
+.journey-year {
+  color: #D98291;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.journey-content h3 {
+  color: #392725;
+  font-size: 21px;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+.journey-content p {
+  max-width: 650px;
+  color: #76615B;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+
+/* ========================================
+   SECTION 4: CHANNEL STATISTICS
+======================================== */
+
+.channel-statistics {
+  padding: 55px 0 14px;
+  border-top: 1px solid #f0e3e5;
+}
+
+.statistics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
+  margin-top: 35px;
+}
+
+.stat-card {
+  min-width: 0;
+  padding: 30px 15px;
+
+  background: #ffffff;
+  border: 1px solid #f0e3e5;
+  border-radius: 12px;
+
+  text-align: center;
+
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  border-color: #D98291;
+  transform: translateY(-4px);
+}
+
+.stat-card h3 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 34px;
+  font-weight: 500;
+  color: #D98291;
+  margin: 0 0 10px;
+  overflow-wrap: anywhere;
+}
+
+.stat-card p {
+  color: #76615B;
+  font-size: 13px;
+  margin: 0;
+}
+
+
+/* ========================================
+   SECTION 5: TEACHING PHILOSOPHY
+======================================== */
+
+.teaching-philosophy {
+  position: relative;
+  width: 100%;
+
+  padding: 65px 45px;
+  margin-top: 30px;
+
+  border-top: 1px solid #f0e3e5;
+  text-align: center;
+}
+
+.teaching-philosophy h2 {
+  max-width: 800px;
+  margin: 0 auto 20px;
+
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 500;
+  line-height: 1.35;
+
+  color: #392725;
+}
+
+.teaching-philosophy h2 span {
+  color: #D98291;
+}
+
+.teaching-philosophy p {
+  max-width: 720px;
+  margin: 0 auto;
+
+  color: #76615B;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+
+/* ========================================
+   TABLET / IPAD LANDSCAPE
+======================================== */
+
+@media (max-width: 1024px) {
+
+  .teaching-page {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .playlist-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+  }
+
+  .statistics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+
+/* ========================================
+   IPAD PORTRAIT
+======================================== */
+
+@media (max-width: 768px) {
+
+  .teaching-page {
+    padding: 43px 6% 70px;
+  }
+
+  .channel-story {
+    padding: 25px 0 45px;
+  }
+
+  .story-intro {
+    font-size: 17px;
+  }
+
+  .story-description {
+    font-size: 14px;
+  }
+
+  .section-wave {
+    height: 45px;
+    margin: 5px 0 20px;
+  }
+
+  .playlist-section,
+  .channel-journey,
+  .channel-statistics {
+    padding: 45px 0;
+  }
+
+  .playlist-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .playlist-content {
+    padding: 20px;
+  }
+
+  .playlist-content p {
+    min-height: auto;
+  }
+
+  .teaching-philosophy {
+    padding: 43px 15px;
+  }
+
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 576px) {
+
+  .teaching-page {
+    padding: 35px 6% 39px;
+  }
+
+  .teaching-container {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .channel-story {
+    padding: 25px 0 35px;
+  }
+
+  .channel-story h1 {
+    font-size: 40px;
+  }
+
+  .story-intro {
+    font-size: 16px;
+  }
+
+  .story-description {
+    font-size: 14px;
+  }
+
+  .section-heading h2 {
+    font-size: 32px;
+  }
+
+  /* One card per row */
+
+  .playlist-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 25px;
+    width: 100%;
+  }
+
+  .playlist-card {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  /* Responsive thumbnail */
+
+  .playlist-placeholder {
+    display: block;
+    position: relative;
+
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+
+    height: auto;
+    aspect-ratio: 16 / 9;
+
+    overflow: hidden;
+  }
+
+  .playlist-preview {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+  }
+
+  .playlist-preview img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .playlist-content {
+    padding: 22px;
+  }
+
+  .playlist-content h3 {
+    font-size: 19px;
+  }
+
+  .playlist-content p {
+    min-height: auto;
+    font-size: 13px;
+  }
+
+  .section-wave {
+    height: 38px;
+  }
+
+  .playlist-section,
+  .channel-journey,
+  .channel-statistics {
+    padding: 35px 0;
+  }
+
+  .statistics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .stat-card {
+    padding: 24px 10px;
+  }
+
+  .stat-card h3 {
+    font-size: 29px;
+  }
+
+  .journey-timeline {
+    margin-left: 8px;
+    padding-left: 25px;
+  }
+
+  .journey-dot {
+    left: -32px;
+  }
+
+  .teaching-philosophy {
+    padding: 40px 10px;
+  }
+
+  .teaching-philosophy h2 {
+    font-size: 32px;
+  }
+
+  .teaching-philosophy p {
+    font-size: 14px;
+  }
+
+}
+
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 380px) {
+
+  .teaching-page {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .channel-story h1 {
+    font-size: 36px;
+  }
+
+  .section-heading h2 {
+    font-size: 29px;
+  }
+
+  .playlist-content {
+    padding: 18px;
+  }
+
+  .playlist-content h3 {
+    font-size: 18px;
+  }
+
+  .stat-card h3 {
+    font-size: 25px;
+  }
+
+  .teaching-philosophy h2 {
+    font-size: 29px;
+  }
+
+  .playlist-play-button {
+    width: 48px;
+    height: 34px;
+    font-size: 25px;
+  }
+
+}
+
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .playlist-card,
+  .channel-link,
+  .stat-card,
+  .playlist-content a,
+  .playlist-preview img,
+  .playlist-play-button {
+    transition: none;
+  }
+
+}

@@ -1,0 +1,272 @@
+
+/* ==============================
+   NAVBAR
+================================ */
+
+:host {
+  display: block;
+  position: sticky;
+  top: 0;
+  z-index: 1050;
+}
+
+.portfolio-navbar {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 11px 0;
+  border-bottom: 1px solid #eeeeee;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.20);
+}
+
+/* Main container */
+
+.portfolio-navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+/* ==============================
+   BRAND
+================================ */
+
+.portfolio-navbar .navbar-brand {
+  color: #171717;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-right: 0;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.portfolio-navbar .navbar-brand:hover {
+  color: #171717;
+}
+
+.portfolio-navbar .navbar-brand span {
+  font-weight: 400;
+  color: #777777;
+}
+
+
+/* ==============================
+   NAVIGATION LAYOUT
+================================ */
+
+.portfolio-navbar .navbar-collapse {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-grow: 1;
+  min-width: 0;
+  margin-left: 0;
+}
+
+/* Center links */
+
+.portfolio-navbar .nav-center {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+
+/* ==============================
+   NAVIGATION LINKS
+================================ */
+
+.portfolio-navbar .nav-link {
+  color: #222222;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 10px 8px;
+  transition: color 0.3s ease;
+  white-space: nowrap;
+}
+
+.portfolio-navbar .nav-link:hover {
+  color: #D98291;
+}
+
+
+/* ==============================
+   PROJECT DROPDOWN
+================================ */
+
+.portfolio-navbar .dropdown-menu {
+  border: 1px solid #eeeeee;
+  border-radius: 10px;
+  padding: 8px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.portfolio-navbar .dropdown-item {
+  font-size: 13px;
+  padding: 10px 14px;
+  border-radius: 6px;
+}
+
+.portfolio-navbar .dropdown-item:hover {
+  background-color: #fbf1f3;
+  color: #D98291;
+}
+
+
+/* ==============================
+   SEARCH ICON
+================================ */
+
+.portfolio-navbar .search-item {
+  display: flex;
+  align-items: center;
+}
+
+.portfolio-navbar .search-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  color: #333333;
+  font-size: 17px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.portfolio-navbar .search-button:hover {
+  color: #D98291;
+}
+
+
+/* ==============================
+   CONTACT BUTTON
+================================ */
+
+.portfolio-navbar .contact-item {
+  display: flex;
+  align-items: center;
+  margin-left: 20px;
+  flex-shrink: 0;
+}
+
+.portfolio-navbar .contact-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background-color: #D98291;
+  color: #ffffff;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  transition: background-color 0.3s ease;
+}
+
+.portfolio-navbar .contact-button i {
+  font-size: 12px;
+}
+
+.portfolio-navbar .contact-button:hover {
+  background-color: #BD6677;
+  color: #ffffff;
+}
+
+
+/* ==============================
+   DESKTOP ALIGNMENT
+================================ */
+
+@media (min-width: 992px) {
+
+  .portfolio-navbar .navbar-brand {
+    margin-right: 25px;
+  }
+
+  .portfolio-navbar .navbar-collapse {
+    display: flex !important;
+  }
+
+  .portfolio-navbar .nav-center {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+}
+
+
+/* ==============================
+   MOBILE RESPONSIVENESS
+================================ */
+
+@media (max-width: 991px) {
+
+  .portfolio-navbar {
+    padding: 14px 0;
+  }
+
+  .portfolio-navbar .container {
+    flex-wrap: wrap;
+  }
+
+  .portfolio-navbar .navbar-collapse {
+    display: none;
+    width: 100%;
+    flex-basis: 100%;
+    margin-left: 0;
+  }
+
+  .portfolio-navbar .navbar-collapse.show {
+    display: block;
+  }
+
+  .portfolio-navbar .nav-center {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 4px;
+    margin: 15px 0;
+  }
+
+  .portfolio-navbar .nav-link {
+    padding: 10px 0;
+  }
+
+  .portfolio-navbar .search-item {
+    margin: 5px 0;
+  }
+
+  .portfolio-navbar .contact-item {
+    margin: 10px 0;
+  }
+
+}
+
+
+/* ==============================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 480px) {
+
+  .portfolio-navbar .navbar-brand {
+    font-size: 19px;
+  }
+
+}
