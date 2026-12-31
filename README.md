@@ -8,7 +8,7 @@ Built with Angular, the portfolio brings together my experience in software deve
 
 ## 🌐 Live Website
 
-**Portfolio:** [https://snehar.com](https://snehar.com)
+**Portfolio:** [https://sneharaveendran.com](https://sneharaveendran.com)
 
 *Coming soon after deployment and domain configuration.*
 
